@@ -1,0 +1,6 @@
+{
+  "name": "极简博客管理系统",
+  "description": "个人博客管理系统，支持Markdown编辑、分类文件夹、可重复使用的自定义标签等功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
